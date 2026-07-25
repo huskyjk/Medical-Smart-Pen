@@ -1,0 +1,19 @@
+menu "Pen application tasks"
+
+    config BAIDU_TTS_ACCESS_TOKEN
+        string "Baidu TTS Access Token"
+        default "24.0457686095d3d5f47dd43ee01453ea89.2592000.1785150243.282335-123732597"
+        help
+            百度语音合成 API 的 Access Token。有效期30天，过期后需要手动获取新的 Token。
+            获取地址：https://aip.baidubce.com/oauth/2.0/token
+            参数：client_id=UyaUtefh2ctS2GCP7MLzAP4s&client_secret=15bxWjmvn8BZGynhxqFQt1h8cNqmcr8p&grant_type=client_credentials
+
+    config JISU_API_APPKEY
+        string "Jisu API Appkey"
+        default "0c0ea5cfcb652a5f"
+        help
+            极速数据 API 的 appkey，用于药品条码查询。
+            注册地址：https://www.jisuapi.com
+            申请药品查询接口后获取 appkey。
+
+endmenu

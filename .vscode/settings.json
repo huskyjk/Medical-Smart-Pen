@@ -1,0 +1,41 @@
+{
+  "idf.currentSetup": "/home/husky/.espressif/v6.0.1/esp-idf",
+  "idf.eimIdfJsonPath": "/home/did/.espressif/tools/eim_idf.json",
+  "idf.extensionActivationMode": "always",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+  },
+  "idf.openOcdConfigs": [
+    "board/esp32s3-builtin.cfg"
+  ],
+  "idf.port": "/dev/ttyACM0",
+  "clangd.path": "/home/did/.espressif/tools/esp-clang/esp-20.1.1_20250829/esp-clang/bin/clangd",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=/home/did/pr/esp32/pen/build"
+  ],
+  "idf.flashType": "JTAG",
+  "files.exclude": {
+    ".git": true,
+    ".clangd": true,
+    "build": true,
+    ".cache": true,
+    ".agents": true,
+    ".codex": true,
+    ".devcontainer": true,
+    ".vscode": true,
+    "sdkconfig": true,
+    "pcb": true,
+    ".gitignore": true,
+    "managed_components": true,
+    "dependencies.lock": true,
+    "main": true,
+    ".clang-format": true
+  },
+  "search.exclude": {
+    "build": true,
+    ".cache": true
+  },
+  "idf.monitorPort": "/dev/ttyACM0"
+}

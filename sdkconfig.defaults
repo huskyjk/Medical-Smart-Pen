@@ -1,0 +1,35 @@
+# This file was generated using idf.py save-defconfig or menuconfig [D] key. It can be edited manually.
+# Espressif IoT Development Framework (ESP-IDF) 6.0.1 Project Minimal Configuration
+#
+# default:
+CONFIG_IDF_TARGET="esp32s3"
+
+#
+# Serial flasher config
+#
+CONFIG_ESPTOOLPY_FLASHMODE_QIO=y
+CONFIG_ESPTOOLPY_FLASHSIZE_8MB=y
+# end of Serial flasher config
+
+#
+# Partition Table
+#
+CONFIG_PARTITION_TABLE_SINGLE_APP_LARGE=y
+# end of Partition Table
+
+#
+# Component config
+#
+
+# 控制台输出 ------------------------------------------------------------------
+# 使用默认 UART0 作为主控制台。
+CONFIG_ESP_CONSOLE_UART_DEFAULT=y
+# 不启用辅助控制台。
+CONFIG_ESP_CONSOLE_SECONDARY_NONE=y
+
+#
+# ESP System Settings
+#
+CONFIG_ESP_DEFAULT_CPU_FREQ_MHZ_240=y
+# end of ESP System Settings
+# end of Component config
